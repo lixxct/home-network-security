@@ -42,3 +42,9 @@ I added the target VLAN membership to the access port, set its port VLAN ID (PVI
 A valid IP address does not tell me whether a device joined the right network. I now check the adapter, subnet, gateway, and resolver separately before changing anything. I also test what a restricted device *should* be able to do, like resolve DNS, and what it *should not* be able to do, like reach a trusted device.
 
 This is a simplified work sample from a home lab, not a production deployment. Real network names, addresses, identifiers, screenshots, logs, and configuration exports are not included.
+
+## Case study: Raspberry Pi and Pi-hole DNS
+
+I tested Pi-hole on one Windows PC before rolling it out through the router’s DHCP settings. The write-up shows how I checked which resolver clients were using without relaxing the network boundaries.
+
+- [Raspberry Pi 5 + Pi-hole: Setting Up and Verifying Network DNS](docs/pi-hole-dns.md)
